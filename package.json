@@ -1,0 +1,1 @@
+{"description":"Framehouse — cinematic product-launch films for startups. Landing page.","devDependencies":{"typescript":"^5.7.2","vite":"^6.0.3"},"name":"framehouse-launch-films","private":true,"scripts":{"build":"tsc --noEmit && vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}
